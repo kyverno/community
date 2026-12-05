@@ -46,3 +46,4 @@ In order to add yourself as a contributor, please open a PR to add your informat
 | Ahmed Faraj           | [@Ahmad-Faraj](https://github.com/Ahmad-Faraj)             |
 | Maximilian Rink       | [@MaxRink](https://github.com/MaxRink)                     |
 | Nishant               | [@nishant-devv](https://github.com/nishant-devv)           |
+| Kushagar Garg         | [@Dreamstick9](https://github.com/Dreamstick9)             |
