@@ -47,6 +47,10 @@ For information regarding the security of this project please join our [Slack ch
 2. The project security team will send an initial response to the disclosure in 3-5 days. Once the vulnerability and fix are confirmed, the team will plan to release the fix in 7 to 28 days based on the severity and complexity.
 3. You may be contacted by a project maintainer to further discuss the reported item. Please bear with us as we seek to understand the breadth and scope of the reported problem, recreate it, and confirm if there is a vulnerability present.
 
+## Credit and CVEs
+
+Every independent private report of a valid issue is credited on the published advisory. When the same issue is reported more than once, the CVE is requested on the first report and later independent reports are added as credited reporters on that same advisory. Credit is attached to a GitHub Security Advisory report, so a report that only arrived by other means is credited once a private GitHub vulnerability report has been filed for it. Credit is never confirmed outside the advisory itself.
+
 ## Supported Versions
 
 Kyverno versions follow [Semantic Versioning](https://semver.org/) terminology and are expressed as x.y.z:
