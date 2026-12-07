@@ -14,3 +14,4 @@ https://github.com/orgs/kyverno/teams/kyverno-maintainers
 | Luc Chmielowski          | [@lucchmielowski](https://github.com/lucchmielowski)   | Nirmata                   |
 | Jyotiraditya Panda       | [@rx18-eng](https://github.com/rx18-eng)               | Independent Contributor   |
 | Suhani                   | [@Suhani95](https://github.com/Suhani95)               | Independent Contributor   |
+| Raunak Madan             | [@raunak-nirmata](https://github.com/raunak-nirmata)   | Nirmata                   |
