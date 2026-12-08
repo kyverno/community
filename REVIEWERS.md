@@ -15,3 +15,5 @@ https://github.com/orgs/kyverno/teams/kyverno-maintainers
 | Jyotiraditya Panda       | [@rx18-eng](https://github.com/rx18-eng)               | Independent Contributor   |
 | Raunak Madan             | [@raunak-nirmata](https://github.com/raunak-nirmata)   | Nirmata                   |
 | Rohan Raj                | [@Rohanraj123](https://github.com/Rohanraj123)         | Nirmata                   |
+| Suhani                   | [@Suhani95](https://github.com/Suhani95)               | Independent Contributor   |
+
