@@ -45,5 +45,7 @@ In order to add yourself as a contributor, please open a PR to add your informat
 | Jitendra Rewar        | [@JituRewar](https://github.com/JituRewar)                 |
 | Ahmed Faraj           | [@Ahmad-Faraj](https://github.com/Ahmad-Faraj)             |
 | Maximilian Rink       | [@MaxRink](https://github.com/MaxRink)                     |
+| Shreyansh Kaushal     | [@ShreyanshK1103](https://github.com/ShreyanshK1103)       |
 | Nishant               | [@nishant-devv](https://github.com/nishant-devv)           |
-| Om Ji Kesharwani      | [@Om-Beast](https://github.com/Om-Beast) |
+| Om Ji Kesharwani      | [@Om-Beast](https://github.com/Om-Beast)                   |
+| Kushagar Garg         | [@Dreamstick9](https://github.com/Dreamstick9)             |
