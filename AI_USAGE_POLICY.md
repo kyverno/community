@@ -34,7 +34,19 @@ Current AI tools are useful as coding assistants — but not as autonomous contr
 
    Many AI coding tools automatically add `Co-authored-by` trailers—this is acceptable and need not be changed to `Assisted-by`.
 
-[Kyverno Maintainers](https://github.com/kyverno/community/blob/main/MAINTAINERS.md) are exempt from these rules and may use AI tools at their discretion; they've proven themselves trustworthy to apply good judgment.
+6. AI can help write the code, but explaining it is your job. Grammar, spelling, and translation tools are fine on text you wrote; pasting generated text is not.
+
+   * **Replies to human reviewers** must always be written by you, in your own words. A reviewer is spending their time on your change; they should be talking to you. Replies to review bots aren't covered by this.
+
+   * **PR and issue descriptions** must be written by you: what changed, why, and how you verified it.
+
+   * **Code comments** should preferably be written by you. If AI wrote a comment, rewrite it in your own words or remove it.
+
+   If a description or your replies read as generated, or you can't answer follow-up questions about your own change, the PR may be closed.
+
+7. Keep PRs small and single-purpose: one logical change per PR. A PR with more than ~500 hand-written changed lines, not counting generated files or test fixtures, won't be reviewed until its author has demoed it, either by presenting it at a [Kyverno maintainers meeting](https://kyverno.io/community/#community-meetings) (add it to the agenda and link the agenda item in the PR) or by posting a recorded demo video on the PR. Splitting the work into smaller PRs avoids this step.
+
+[Kyverno Maintainers](https://github.com/kyverno/community/blob/main/MAINTAINERS.md) are exempt from these rules and may use AI tools at their discretion; they've proven themselves trustworthy to apply good judgment. Two exceptions apply to everyone, maintainers included: replies to human reviewers must always be written by you (rule 6), and the PR size and demo rule (rule 7). Maintainers are also strongly encouraged to write their own PR and issue descriptions.
 
 ## Website & Blog Guidelines
 
