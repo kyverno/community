@@ -98,8 +98,8 @@ Contributors are individuals who have made five (5) contributions to the project
 - Kyverno Contributor badge issued via Credly
 - Can be trusted to contribute safely and effectively
 
-To join the Kyverno project as a Contributor create a Pull Request (PR) in the [Kyverno repository](https://github.com/kyverno/kyverno) with the following:
-1. Changes to add yourself to the [CONTRIBUTORS.md](https://github.com/kyverno/kyverno/blob/main/CONTRIBUTORS.md) file
+To join the Kyverno project as a Contributor, open a pull request (PR) in [kyverno/community](https://github.com/kyverno/community) with the following:
+1. Changes to add yourself to the [CONTRIBUTORS.md](./CONTRIBUTORS.md) file
 2. Links to your prior contributions (at least three (3) successfully merged PRs + another two (2) contributions as listed above)
 3. Links to any contributions that were not PRs including slack discussions, issue comments, published blog posts, tutorials, etc.
 4. Date of attendance at a Community and/or Maintainer Meeting
